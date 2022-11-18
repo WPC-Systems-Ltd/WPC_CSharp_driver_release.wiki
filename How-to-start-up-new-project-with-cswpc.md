@@ -16,9 +16,49 @@
  
 # Download `cswpc` from NuGet
 
- - Choose `Tools` -> `NuGet Package Manager` -> `Manage NuGet Packages for Solution...` 
- <img src='https://user-images.githubusercontent.com/45706135/202614034-93f660b4-ea70-49cb-8245-1fb696ffd2b0.JPG' width="600px"/> 
+> **Note**
+> You can take `PM` or `.NET CLI` or `Manual` method to install `cswpc`
 
+## Use `PM`
+
+The [Package Manager](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) Console in Visual Studio uses PowerShell commands to interact with NuGet packages.
+
+- Choose `Tools` -> `NuGet Package Manager` -> `Package Manager Console`  
+ <img src='https://user-images.githubusercontent.com/45706135/202636440-115fa803-8f51-4d39-98b5-9b76918cdbcf.JPG' width="600px"/> 
+
+Using following commands 
+```
+NuGet\Install-Package cswpc
+```
+ <img src='https://user-images.githubusercontent.com/45706135/202637413-405d8fbe-caaf-4d2e-a122-bf65fd0a8ce3.JPG' width="600px"/>   
+
+If you install successfully, it will show the following messages
+
+ <img src='https://user-images.githubusercontent.com/45706135/202638098-6b27d911-9c2d-492c-ad8e-f41e2503e988.JPG' width="600px"/>    
+
+## Use `.NET CLI`
+
+The [.NET command-line interface (CLI)](https://learn.microsoft.com/en-us/dotnet/core/tools/) is a cross-platform toolchain for developing, building, running, and publishing .NET applications.
+ 
+> **Note**
+> You can use any other command prompt.
+ 
+Change directory to project folder path.
+  
+Using following commands 
+```
+dotnet add package cswpc
+``` 
+ <img src='https://user-images.githubusercontent.com/45706135/202640897-b2c8eb96-717b-418f-8d20-42bc1a935dab.JPG' width="600px"/>  
+
+If you install successfully, it will show the following messages
+ 
+ <img src='https://user-images.githubusercontent.com/45706135/202641823-1d13a132-134a-4aad-af77-bbf21d8d1124.JPG' width="600px"/>  
+
+## Manual 
+ - Choose `Tools` -> `NuGet Package Manager` -> `Manage NuGet Packages for Solution...` 
+ <img src='https://user-images.githubusercontent.com/45706135/202636291-e98e730b-4375-40dc-b732-cb2896bbb7a0.JPG' width="600px"/> 
+  
  - Go to `Browse` tab and search `cswpc`
  - Choose `WPC_Test` project and `install`
 
@@ -27,7 +67,7 @@
  - Click`OK`
  <img src='https://user-images.githubusercontent.com/45706135/202615044-6d53d6fe-d138-448b-8e12-005f7f10b6f5.JPG' width="600px"/> 
  
- - It will show information in the output
+ - If you install successfully, it will show the following messages
  <img src='https://user-images.githubusercontent.com/45706135/202615275-0a80ebaa-4dcd-499f-8785-1a6bf3dc1971.JPG' width="600px"/>  
  
 # Use quick start example code
