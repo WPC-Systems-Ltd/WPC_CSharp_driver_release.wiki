@@ -8,16 +8,16 @@
  - Fill project name "WPC_Test" in box and click `next step`
 <img src='https://user-images.githubusercontent.com/45706135/202611763-7ca634c1-fd5a-4b3b-acf9-93a6db5fd39c.JPG' width="600px"/>
 
- - Select `.NET6.0` in framework then click `create`
+ - Select `.NET6.0` in framework menu then click `create`
  <img src='https://user-images.githubusercontent.com/45706135/202611907-826b376c-d980-4837-bdd7-f4f5c4402b72.JPG' width="600px"/>
  
- - Now "WPC_Test" is your own project name and `Program.cs` is your default code .cs file
+ - Now the project named "WPC_Test" is created and it also created a default .cs code named "Program.cs".
  <img src='https://user-images.githubusercontent.com/45706135/202612142-89a1cf08-24c0-4145-9966-65d5b22404ac.JPG' width="600px"/>
  
 # 2. Download and install `cswpc` through NuGet
 
 > **Note**
-> You have three ways to install `cswpc`: (1)`PM` (2)`.NET CLI` or (3)`install Manually`. 
+> You have three different ways to install `cswpc`: (1)`PM` (2)`.NET CLI` or (3)`install Manually`. 
 
 ## a. Using `PM` (Package manager)
 
